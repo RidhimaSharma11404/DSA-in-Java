@@ -1,5 +1,6 @@
 class Solution {
     public int maxProfit(int k, int[] prices) {
+        int n = prices.length;
 
         int[] buy = new int[k + 1];
         int[] sell = new int[k + 1];
@@ -10,15 +11,9 @@ class Solution {
 
             for (int t = 1; t <= k; t++) {
 
-                buy[t] = Math.max(
-                    buy[t],
-                    sell[t - 1] - price
-                );
+                buy[t] = Math.max(buy[t], sell[t - 1] - price);
 
-                sell[t] = Math.max(
-                    sell[t],
-                    buy[t] + price
-                );
+                sell[t] = Math.max(sell[t], buy[t] + price);
             }
         }
 
