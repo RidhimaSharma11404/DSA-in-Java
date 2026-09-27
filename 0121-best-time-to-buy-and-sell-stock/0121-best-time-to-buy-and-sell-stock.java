@@ -1,9 +1,8 @@
-import java.util.*;
 class Solution {
     public int maxProfit(int[] prices) {
         int n=prices.length;
-        int []prefix=new int[n];
-        int []suffix=new int[n];
+        int []prefix=new int[n+1];
+        int []suffix=new int[n+1];
         prefix[0]=prices[0];
         for(int i=1;i<n;i++){
             prefix[i]=Math.min(prefix[i-1],prices[i]);
@@ -15,7 +14,9 @@ class Solution {
         int profit=0;
         for(int i=0;i<n;i++){
             profit=Math.max(profit,suffix[i]-prefix[i]);
+
         }
         return profit;
+        
     }
 }
