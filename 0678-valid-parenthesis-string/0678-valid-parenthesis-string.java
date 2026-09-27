@@ -1,24 +1,28 @@
 class Solution {
     public boolean checkValidString(String s) {
-        int minOpen = 0;
-        int maxOpen = 0;
-        for (char c : s.toCharArray()) {
-            if (c == '(') {
-                minOpen++;
-                maxOpen++;
-            } else if (c == ')') {
-                minOpen--;
-                maxOpen--;
-            } else {
-                minOpen--;
-                maxOpen++;
+        int min=0;
+        int max=0;
+        for(char ch:s.toCharArray()){
+            if(ch=='('){
+                min++;
+                max++;
             }
-            if (maxOpen < 0) {
+            else if(ch==')'){
+                min--;
+                max--;
+            }else{
+                min--;
+                max++;
+            }
+            if(max<0){
                 return false;
-            }
-            minOpen = Math.max(minOpen, 0);
-        }
 
-        return minOpen == 0;
+            }
+            if(min<0){
+                min=0;
+            }
+        }
+        return min==0;
+        
     }
 }
