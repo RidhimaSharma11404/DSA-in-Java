@@ -108,6 +108,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0053-maximum-subarray) |
@@ -224,6 +225,7 @@
 | [0008-string-to-integer-atoi](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0014-longest-common-prefix) |
+| [0022-generate-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0058-length-of-last-word) |
@@ -363,6 +365,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -666,4 +669,8 @@
 |  |
 | ------- |
 | [1195-fizz-buzz-multithreaded](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1195-fizz-buzz-multithreaded) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
