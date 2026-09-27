@@ -662,4 +662,8 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0204-count-primes) |
+## Concurrency
+|  |
+| ------- |
+| [1195-fizz-buzz-multithreaded](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1195-fizz-buzz-multithreaded) |
 <!---LeetCode Topics End-->
