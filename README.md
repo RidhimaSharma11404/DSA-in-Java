@@ -157,6 +157,7 @@
 | [0189-rotate-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
+| [0412-fizz-buzz](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0412-fizz-buzz) |
 | [0836-rectangle-overlap](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0836-rectangle-overlap) |
 | [0973-k-closest-points-to-origin](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0973-k-closest-points-to-origin) |
 | [1248-count-number-of-nice-subarrays](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1248-count-number-of-nice-subarrays) |
@@ -233,6 +234,7 @@
 | [0205-isomorphic-strings](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0392-is-subsequence) |
+| [0412-fizz-buzz](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0516-longest-palindromic-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0516-longest-palindromic-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -525,6 +527,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0054-spiral-matrix) |
+| [0412-fizz-buzz](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0412-fizz-buzz) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Divide and Conquer
