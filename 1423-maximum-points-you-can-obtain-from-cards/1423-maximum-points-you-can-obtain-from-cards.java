@@ -11,11 +11,12 @@ class Solution {
             sum-=cardPoints[k-i];
             sum+=cardPoints[n-i];
             ans=Math.max(ans,sum);
-
-
         }
         return ans;
 
+
+
+        
         
     }
 }
