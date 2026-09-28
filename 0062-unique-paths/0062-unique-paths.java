@@ -5,10 +5,13 @@ class Solution {
             Arrays.fill(row,-1);
         }
         return func(m-1,n-1,dp);
+
+
+
         
     }
-    public int func(int i,int j,int[][]dp){
-        if(i==0 || j==0){
+    public int func(int i,int j,int [][]dp){
+        if(i==0||j==0){
             return 1;
         }
         if(i<0||j<0){
@@ -21,6 +24,6 @@ class Solution {
         int down=func(i,j-1,dp);
         dp[i][j]=up+down;
         return dp[i][j];
-
     }
+
 }
