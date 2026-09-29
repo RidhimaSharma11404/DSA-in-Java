@@ -36,6 +36,7 @@
 | [0134-gas-station](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0169-majority-element) |
@@ -580,6 +581,7 @@
 | ------- |
 | [0078-subsets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Trie
