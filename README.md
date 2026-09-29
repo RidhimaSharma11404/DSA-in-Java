@@ -493,6 +493,7 @@
 | [0207-course-schedule](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0547-number-of-provinces](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0695-max-area-of-island) |
@@ -730,6 +731,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -742,4 +744,13 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Binary Lifting
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
