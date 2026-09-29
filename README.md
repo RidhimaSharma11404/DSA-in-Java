@@ -336,6 +336,7 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0210-course-schedule-ii) |
@@ -480,6 +481,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0145-binary-tree-postorder-traversal) |
 | [0200-number-of-islands](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0200-number-of-islands) |
@@ -715,6 +717,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Tree
@@ -722,6 +725,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0145-binary-tree-postorder-traversal) |
 <!---LeetCode Topics End-->
