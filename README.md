@@ -50,6 +50,7 @@
 | [0217-contains-duplicate](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0238-product-of-array-except-self) |
+| [0239-sliding-window-maximum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0283-move-zeroes) |
@@ -406,6 +407,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0209-minimum-size-subarray-sum) |
+| [0239-sliding-window-maximum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0643-maximum-average-subarray-i) |
@@ -539,6 +541,7 @@
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0239-sliding-window-maximum) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Simulation
 |  |
@@ -639,6 +642,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0621-task-scheduler) |
@@ -690,4 +694,12 @@
 | [0022-generate-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0078-subsets) |
 | [0494-target-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0494-target-sum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
