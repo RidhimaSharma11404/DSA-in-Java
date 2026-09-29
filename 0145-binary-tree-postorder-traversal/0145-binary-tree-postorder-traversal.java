@@ -19,6 +19,7 @@ class Solution {
         postorder(root,ans);
         return ans;
         
+        
     }
     void postorder(TreeNode root,List<Integer>ans){
         if(root==null){
@@ -27,5 +28,10 @@ class Solution {
         postorder(root.left,ans);
         postorder(root.right,ans);
         ans.add(root.val);
+        
+
+
+
     }
 }
+    
