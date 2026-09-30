@@ -23,8 +23,7 @@ class Solution {
         root.right=temp;
         invertTree(root.left);
         invertTree(root.right);
-        return root;
 
-        
+        return root;
     }
 }
