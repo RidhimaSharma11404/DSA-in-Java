@@ -29,7 +29,7 @@ class Solution {
         }
         int left=minDepth(root.left);
         int right=minDepth(root.right);
-        return 1+Math.min(left,right);
+        return 1+Math.min(right,left);
         
     }
 }
