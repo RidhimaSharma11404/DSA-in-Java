@@ -352,6 +352,7 @@
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0542-01-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0547-number-of-provinces) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0695-max-area-of-island](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0802-find-eventual-safe-states) |
@@ -507,6 +508,7 @@
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0543-diameter-of-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0547-number-of-provinces) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0695-max-area-of-island](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0802-find-eventual-safe-states) |
@@ -750,6 +752,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0543-diameter-of-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -771,6 +774,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0543-diameter-of-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
