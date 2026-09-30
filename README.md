@@ -356,6 +356,7 @@
 | [0695-max-area-of-island](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0802-find-eventual-safe-states) |
+| [0993-cousins-in-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0993-cousins-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0994-rotting-oranges) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1971-find-if-path-exists-in-graph) |
@@ -512,6 +513,7 @@
 | [0695-max-area-of-island](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0802-find-eventual-safe-states) |
+| [0993-cousins-in-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0993-cousins-in-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
@@ -755,6 +757,7 @@
 | [0637-average-of-levels-in-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0993-cousins-in-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0993-cousins-in-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Binary Tree
 |  |
@@ -777,6 +780,7 @@
 | [0637-average-of-levels-in-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0993-cousins-in-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0993-cousins-in-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Binary Lifting
 |  |
