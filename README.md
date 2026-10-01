@@ -244,6 +244,7 @@
 | [0058-length-of-last-word](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0115-distinct-subsequences) |
+| [0127-word-ladder](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0151-reverse-words-in-a-string) |
 | [0179-largest-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0205-isomorphic-strings) |
@@ -345,6 +346,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0127-word-ladder](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0127-word-ladder) |
 | [0199-binary-tree-right-side-view](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0207-course-schedule) |
@@ -461,6 +463,7 @@
 | [0001-two-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0013-roman-to-integer) |
+| [0127-word-ladder](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0205-isomorphic-strings) |
@@ -823,4 +826,8 @@
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0543-diameter-of-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
