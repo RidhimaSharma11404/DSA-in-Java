@@ -1,57 +1,51 @@
 class Solution {
-    public boolean canFinish(int V, int[][] edges) {
-     
-        ArrayList<Integer>[] graph = new ArrayList[V];
-        for(int i = 0; i < V; i++) {
+    public boolean canFinish(int numCourses, int[][] prerequisites) {
+
+        int[] indegree = new int[numCourses];
+
+        ArrayList<Integer>[] graph = new ArrayList[numCourses];
+
+        for (int i = 0; i < numCourses; i++) {
             graph[i] = new ArrayList<>();
         }
 
-        // 2. Build graph + indegree
-        int[] indegree = new int[V];
+        // Build graph
+        for (int[] edge : prerequisites) {
 
-        for(int[] edge : edges) {
-
-            int u = edge[0];
-            int v = edge[1];
+            int u = edge[1];
+            int v = edge[0];
 
             graph[u].add(v);
             indegree[v]++;
         }
 
-        // 3. Put indegree 0 nodes in queue
         Queue<Integer> q = new LinkedList<>();
 
-        for(int i = 0; i < V; i++) {
-            if(indegree[i] == 0) {
-                q.add(i);
+        // Add nodes with 0 indegree
+        for (int i = 0; i < numCourses; i++) {
+
+            if (indegree[i] == 0) {
+                q.offer(i);
             }
         }
 
-        // 4. BFS
-        int[] ans = new int[V];
-        int index = 0;
+        int count = 0;
 
-        while(!q.isEmpty()) {
+        while (!q.isEmpty()) {
 
             int node = q.poll();
+            count++;
 
-            ans[index++] = node;
+            for (int next : graph[node]) {
 
-            for(int neighbour : graph[node]) {
+                indegree[next]--;
 
-                indegree[neighbour]--;
-
-                if(indegree[neighbour] == 0) {
-                    q.add(neighbour);
+                if (indegree[next] == 0) {
+                    q.offer(next);
                 }
             }
         }
 
-        // 5. Cycle check
-        if(index != V) {
-            return false;
-        }
-
-        return true;
+        return count == numCourses;
     }
 }
