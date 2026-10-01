@@ -102,6 +102,7 @@
 | [1314-matrix-block-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1314-matrix-block-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1463-cherry-pickup-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1463-cherry-pickup-ii) |
+| [1584-min-cost-to-connect-all-points](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1584-min-cost-to-connect-all-points) |
 | [1710-maximum-units-on-a-truck](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1710-maximum-units-on-a-truck) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -539,6 +540,7 @@
 | [0547-number-of-provinces](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0785-is-graph-bipartite) |
+| [1584-min-cost-to-connect-all-points](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
@@ -550,6 +552,7 @@
 | [0547-number-of-provinces](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0802-find-eventual-safe-states) |
+| [1584-min-cost-to-connect-all-points](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort
 |  |
@@ -846,4 +849,20 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0785-is-graph-bipartite) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
