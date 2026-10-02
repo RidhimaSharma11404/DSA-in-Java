@@ -28,6 +28,7 @@
 | [0064-minimum-path-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0090-subsets-ii) |
@@ -202,6 +203,7 @@
 | [0054-spiral-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0064-minimum-path-sum) |
+| [0079-word-search](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0200-number-of-islands) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0542-01-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0542-01-matrix) |
@@ -249,6 +251,7 @@
 | [0038-count-and-say](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0072-edit-distance) |
+| [0079-word-search](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0151-reverse-words-in-a-string) |
@@ -510,6 +513,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0100-same-tree) |
@@ -760,6 +764,7 @@
 | [0046-permutations](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0090-subsets-ii) |
 | [0494-target-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0494-target-sum) |
 ## Monotonic Queue
