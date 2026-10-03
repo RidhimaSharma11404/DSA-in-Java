@@ -178,6 +178,7 @@
 | [0204-count-primes](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0412-fizz-buzz) |
+| [0445-add-two-numbers-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0445-add-two-numbers-ii) |
 | [0836-rectangle-overlap](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0836-rectangle-overlap) |
 | [0973-k-closest-points-to-origin](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0973-k-closest-points-to-origin) |
 | [1248-count-number-of-nice-subarrays](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1248-count-number-of-nice-subarrays) |
@@ -413,6 +414,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0234-palindrome-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0445-add-two-numbers-ii) |
 | [0678-valid-parenthesis-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -913,6 +915,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0234-palindrome-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0445-add-two-numbers-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
