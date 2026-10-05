@@ -694,6 +694,7 @@
 | [1661-average-time-of-process-per-machine](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1661-average-time-of-process-per-machine) |
 | [1667-fix-names-in-a-table](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1683-invalid-tweets) |
+| [1693-daily-leads-and-partners](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1693-daily-leads-and-partners) |
 | [1729-find-followers-count](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1757-recyclable-and-low-fat-products) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
