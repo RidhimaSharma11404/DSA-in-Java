@@ -22,4 +22,12 @@
 | [1075-project-employees-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1075-project-employees-i) |
 | [1084-sales-analysis-iii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1084-sales-analysis-iii) |
 | [1683-invalid-tweets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1683-invalid-tweets) |
+## Array
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
