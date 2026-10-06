@@ -18,5 +18,6 @@
 | [0596-classes-with-at-least-5-students](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0596-classes-with-at-least-5-students) |
 | [0620-not-boring-movies](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0627-swap-sex-of-employees) |
+| [1068-product-sales-analysis-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1068-product-sales-analysis-i) |
 | [1683-invalid-tweets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1683-invalid-tweets) |
 <!---LeetCode Topics End-->
