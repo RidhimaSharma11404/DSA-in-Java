@@ -1,8 +1,9 @@
 class Solution {
     public int majorityElement(int[] nums) {
+        int n=nums.length;
         int count=0;
-        int maxcount=0;
         int element=0;
+       
         for(int num:nums){
             if(count==0){
                 element=num;
@@ -12,7 +13,10 @@ class Solution {
             }else{
                 count--;
             }
+
+
         }
         return element;
+        
     }
 }
