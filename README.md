@@ -36,6 +36,7 @@
 | [0283-move-zeroes](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0283-move-zeroes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0594-longest-harmonious-subsequence) |
+| [1695-maximum-erasure-value](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1695-maximum-erasure-value) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -62,6 +63,7 @@
 | [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0594-longest-harmonious-subsequence) |
+| [1695-maximum-erasure-value](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1695-maximum-erasure-value) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -100,4 +102,5 @@
 |  |
 | ------- |
 | [0594-longest-harmonious-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0594-longest-harmonious-subsequence) |
+| [1695-maximum-erasure-value](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1695-maximum-erasure-value) |
 <!---LeetCode Topics End-->
