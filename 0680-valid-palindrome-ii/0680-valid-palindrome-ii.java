@@ -3,10 +3,13 @@ class Solution {
         int left = 0;
         int right = s.length() - 1;
 
-        while (left < right) {
-            if (s.charAt(left) != s.charAt(right)) {
-                return isPalin(s, left + 1, right)
-                    || isPalin(s, left, right - 1);
+        while(left < right) {
+            char cleft = s.charAt(left);
+            char cright = s.charAt(right);
+
+            if(cleft != cright) {
+                return isPalindrome(s, left + 1, right) ||
+                       isPalindrome(s, left, right - 1);
             }
 
             left++;
@@ -16,12 +19,11 @@ class Solution {
         return true;
     }
 
-    public boolean isPalin(String s, int left, int right) {
-        while (left < right) {
-            if (s.charAt(left) != s.charAt(right)) {
+    private boolean isPalindrome(String s, int left, int right) {
+        while(left < right) {
+            if(s.charAt(left) != s.charAt(right)) {
                 return false;
             }
-
             left++;
             right--;
         }
