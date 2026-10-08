@@ -26,6 +26,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0011-container-with-most-water) |
 | [0054-spiral-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -60,6 +61,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0011-container-with-most-water) |
 | [0088-merge-sorted-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -163,6 +165,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0011-container-with-most-water) |
 | [0680-valid-palindrome-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0680-valid-palindrome-ii) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2078-two-furthest-houses-with-different-colors) |
 ## Monotonic Stack
