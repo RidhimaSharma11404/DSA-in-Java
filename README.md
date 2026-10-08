@@ -43,6 +43,7 @@
 | [0904-fruit-into-baskets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0977-squares-of-a-sorted-array) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1695-maximum-erasure-value](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1695-maximum-erasure-value) |
 | [1732-find-the-highest-altitude](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1732-find-the-highest-altitude) |
@@ -145,6 +146,7 @@
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1021-remove-outermost-parentheses) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -153,4 +155,8 @@
 |  |
 | ------- |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2078-two-furthest-houses-with-different-colors) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 <!---LeetCode Topics End-->
