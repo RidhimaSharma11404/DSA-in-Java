@@ -46,6 +46,7 @@
 | [1695-maximum-erasure-value](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1695-maximum-erasure-value) |
 | [1732-find-the-highest-altitude](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1991-find-the-middle-index-in-array) |
+| [2016-maximum-difference-between-increasing-elements](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2574-left-and-right-sum-differences](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2574-left-and-right-sum-differences) |
 ## Dynamic Programming
 |  |
