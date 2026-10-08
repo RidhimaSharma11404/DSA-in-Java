@@ -57,6 +57,7 @@
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0392-is-subsequence) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Two Pointers
 |  |
@@ -68,6 +69,7 @@
 | [0189-rotate-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0680-valid-palindrome-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -141,6 +143,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0125-valid-palindrome](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0125-valid-palindrome) |
 | [0345-reverse-vowels-of-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0680-valid-palindrome-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1021-remove-outermost-parentheses) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2483-minimum-penalty-for-a-shop) |
