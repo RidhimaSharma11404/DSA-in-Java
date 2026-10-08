@@ -47,6 +47,7 @@
 | [1732-find-the-highest-altitude](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1991-find-the-middle-index-in-array) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2016-maximum-difference-between-increasing-elements) |
+| [2078-two-furthest-houses-with-different-colors](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2574-left-and-right-sum-differences](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2574-left-and-right-sum-differences) |
 ## Dynamic Programming
 |  |
@@ -147,4 +148,8 @@
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1021-remove-outermost-parentheses) |
+## Greedy
+|  |
+| ------- |
+| [2078-two-furthest-houses-with-different-colors](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2078-two-furthest-houses-with-different-colors) |
 <!---LeetCode Topics End-->
