@@ -57,6 +57,7 @@
 | [1991-find-the-middle-index-in-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1991-find-the-middle-index-in-array) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2078-two-furthest-houses-with-different-colors) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2574-left-and-right-sum-differences](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2574-left-and-right-sum-differences) |
 ## Dynamic Programming
 |  |
@@ -82,6 +83,7 @@
 | [0680-valid-palindrome-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0680-valid-palindrome-ii) |
 | [0845-longest-mountain-in-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0845-longest-mountain-in-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0977-squares-of-a-sorted-array) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Sorting
 |  |
 | ------- |
@@ -142,6 +144,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0054-spiral-matrix) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Sliding Window
 |  |
 | ------- |
