@@ -13,7 +13,7 @@ class Solution {
             }
             char1[c1]=i+1;
             char2[c2]=i+1;
-
+            
         }
         return true;
     }
