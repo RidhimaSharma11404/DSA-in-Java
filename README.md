@@ -100,6 +100,7 @@
 | [0242-valid-anagram](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0389-find-the-difference) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0594-longest-harmonious-subsequence) |
 | [0881-boats-to-save-people](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0881-boats-to-save-people) |
@@ -117,6 +118,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0594-longest-harmonious-subsequence) |
@@ -131,6 +133,7 @@
 | ------- |
 | [0136-single-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0389-find-the-difference) |
 | [2351-first-letter-to-appear-twice](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2351-first-letter-to-appear-twice) |
 ## Math
 |  |
@@ -189,6 +192,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0680-valid-palindrome-ii) |
 | [0771-jewels-and-stones](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0771-jewels-and-stones) |
