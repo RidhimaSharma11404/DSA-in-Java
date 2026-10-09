@@ -1,18 +1,16 @@
 class Solution {
     public int maxDepth(String s) {
-        
-        int depth=0;
+        int count=0;
         int max=0;
+     
         for(char ch:s.toCharArray()){
             if(ch=='('){
-                depth++;
-                max=Math.max(max,depth);
+                count++;
+                max=Math.max(max,count);
             }else if(ch==')'){
-                depth--;
+                count--;
             }
         }
-        
-
         return max;
     }
 }
