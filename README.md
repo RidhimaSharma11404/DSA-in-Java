@@ -178,6 +178,7 @@
 | [0844-backspace-string-compare](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0844-backspace-string-compare) |
 | [0925-long-pressed-name](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0925-long-pressed-name) |
 | [1021-remove-outermost-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2483-minimum-penalty-for-a-shop) |
@@ -196,10 +197,12 @@
 | [0844-backspace-string-compare](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Greedy
 |  |
 | ------- |
