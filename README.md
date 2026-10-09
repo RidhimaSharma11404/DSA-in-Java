@@ -84,6 +84,7 @@
 | [0392-is-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0392-is-subsequence) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0680-valid-palindrome-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0680-valid-palindrome-ii) |
+| [0844-backspace-string-compare](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0844-backspace-string-compare) |
 | [0845-longest-mountain-in-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0845-longest-mountain-in-array) |
 | [0881-boats-to-save-people](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0881-boats-to-save-people) |
 | [0925-long-pressed-name](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0925-long-pressed-name) |
@@ -156,6 +157,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0054-spiral-matrix) |
+| [0844-backspace-string-compare](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0844-backspace-string-compare) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Sliding Window
 |  |
@@ -173,6 +175,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0680-valid-palindrome-ii) |
+| [0844-backspace-string-compare](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0844-backspace-string-compare) |
 | [0925-long-pressed-name](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0925-long-pressed-name) |
 | [1021-remove-outermost-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1021-remove-outermost-parentheses) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -190,6 +193,7 @@
 ## Stack
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Bracket Sequences
