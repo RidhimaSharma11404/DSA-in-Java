@@ -137,6 +137,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1207-unique-number-of-occurrences) |
 | [1695-maximum-erasure-value](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1695-maximum-erasure-value) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2351-first-letter-to-appear-twice](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2351-first-letter-to-appear-twice) |
 ## Bit Manipulation
@@ -170,6 +171,7 @@
 | [0383-ransom-note](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0594-longest-harmonious-subsequence) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2351-first-letter-to-appear-twice](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2351-first-letter-to-appear-twice) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -198,6 +200,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1695-maximum-erasure-value](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1695-maximum-erasure-value) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -219,6 +222,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2351-first-letter-to-appear-twice](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2351-first-letter-to-appear-twice) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2483-minimum-penalty-for-a-shop) |
