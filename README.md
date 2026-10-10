@@ -67,6 +67,7 @@
 | [2016-maximum-difference-between-increasing-elements](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2574-left-and-right-sum-differences](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2574-left-and-right-sum-differences) |
 ## Dynamic Programming
 |  |
@@ -140,6 +141,7 @@
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2351-first-letter-to-appear-twice](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2351-first-letter-to-appear-twice) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -201,6 +203,7 @@
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1695-maximum-erasure-value](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1695-maximum-erasure-value) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## String
 |  |
 | ------- |
