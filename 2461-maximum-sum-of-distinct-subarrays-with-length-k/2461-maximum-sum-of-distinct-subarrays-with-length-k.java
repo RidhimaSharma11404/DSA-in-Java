@@ -1,0 +1,35 @@
+
+import java.util.*;
+
+class Solution {
+    public long maximumSubarraySum(int[] nums, int k) {
+        int n = nums.length;
+        long max = 0;
+        long sum = 0;
+        HashSet<Integer> set = new HashSet<>();
+        int left = 0;
+
+        for (int right = 0; right < n; right++) {
+            while (set.contains(nums[right])) {
+                set.remove(nums[left]);
+                sum -= nums[left];
+                left++;
+            }
+
+            set.add(nums[right]);
+            sum += nums[right];
+
+            if (right - left + 1 > k) {
+                set.remove(nums[left]);
+                sum -= nums[left];
+                left++;
+            }
+
+            if (right - left + 1 == k && set.size() == k) {
+                max = Math.max(max, sum);
+            }
+        }
+
+        return max;
+    }
+}
