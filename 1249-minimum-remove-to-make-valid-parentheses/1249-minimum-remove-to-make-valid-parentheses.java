@@ -1,30 +1,29 @@
-
 class Solution {
     public String minRemoveToMakeValid(String s) {
-        int count = 0;
-        StringBuilder ans = new StringBuilder();
-
-        for (char ch : s.toCharArray()) {
-            if (ch == '(') {
-                count++;
-                ans.append(ch);
-            } else if (ch == ')') {
-                if (count > 0) {
-                    count--;
-                    ans.append(ch);
+        StringBuilder ans=new StringBuilder();
+        Stack<Integer>st=new Stack<>();
+        char []arr=s.toCharArray();
+        for(int i=0;i<arr.length;i++){
+            if(arr[i]=='('){
+                st.push(i);
+            }else if(arr[i]==')'){
+                if(!st.isEmpty()){
+                    st.pop();
+                }else{
+                    arr[i]='#';
                 }
-            } else {
+            }
+        }
+        while(!st.isEmpty()){
+            arr[st.pop()]='#';
+        }
+      
+        for(char ch:arr){
+            if(ch!='#'){
                 ans.append(ch);
             }
         }
-
-        for (int i = ans.length() - 1; i >= 0 && count > 0; i--) {
-            if (ans.charAt(i) == '(') {
-                ans.deleteCharAt(i);
-                count--;
-            }
-        }
-
         return ans.toString();
+        
     }
 }
