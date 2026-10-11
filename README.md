@@ -13,6 +13,7 @@
 ## Stack
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0682-baseball-game) |
 | [0856-score-of-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -29,4 +30,12 @@
 | [0856-score-of-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+## Array
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0682-baseball-game) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
