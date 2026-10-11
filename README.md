@@ -17,6 +17,7 @@
 ## Stack
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0225-implement-stack-using-queues) |
 | [0682-baseball-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0682-baseball-game) |
 | [0856-score-of-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -55,5 +56,10 @@
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0225-implement-stack-using-queues) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
