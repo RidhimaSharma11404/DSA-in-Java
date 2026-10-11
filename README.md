@@ -10,6 +10,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1544-make-the-string-great](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1544-make-the-string-great) |
 ## Stack
 |  |
 | ------- |
@@ -19,6 +20,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1544-make-the-string-great](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1544-make-the-string-great) |
 ## Greedy
 |  |
 | ------- |
