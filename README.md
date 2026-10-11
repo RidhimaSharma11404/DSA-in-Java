@@ -12,6 +12,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1544-make-the-string-great](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1598-crawler-log-folder) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2390-removing-stars-from-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
 |  |
@@ -24,6 +25,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1544-make-the-string-great](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1598-crawler-log-folder) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2390-removing-stars-from-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2390-removing-stars-from-a-string) |
 ## Greedy
 |  |
@@ -45,5 +47,6 @@
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0682-baseball-game) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2390-removing-stars-from-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
