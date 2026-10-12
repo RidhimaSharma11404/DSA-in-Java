@@ -70,6 +70,7 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0232-implement-queue-using-stacks) |
+| [0933-number-of-recent-calls](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Design
 |  |
@@ -77,6 +78,7 @@
 | [0225-implement-stack-using-queues](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0933-number-of-recent-calls) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -92,4 +94,5 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
