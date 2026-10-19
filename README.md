@@ -125,4 +125,5 @@
 |  |
 | ------- |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
+| [1661-average-time-of-process-per-machine](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1661-average-time-of-process-per-machine) |
 <!---LeetCode Topics End-->
