@@ -42,6 +42,7 @@
 | [0402-remove-k-digits](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1962-remove-stones-to-minimize-the-total) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -60,6 +61,7 @@
 | [1441-build-an-array-with-stack-operations](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1441-build-an-array-with-stack-operations) |
 | [1598-crawler-log-folder](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1598-crawler-log-folder) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2073-time-needed-to-buy-tickets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2558-take-gifts-from-the-richest-pile) |
@@ -124,6 +126,7 @@
 | [0703-kth-largest-element-in-a-stream](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1046-last-stone-weight) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Quickselect
 |  |
