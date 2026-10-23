@@ -64,6 +64,7 @@
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1441-build-an-array-with-stack-operations) |
 | [1598-crawler-log-folder](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1598-crawler-log-folder) |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2073-time-needed-to-buy-tickets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2073-time-needed-to-buy-tickets) |
@@ -108,6 +109,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0496-next-greater-element-i) |
 | [0846-hand-of-straights](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0846-hand-of-straights) |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Data Stream
 |  |
 | ------- |
@@ -148,6 +150,7 @@
 |  |
 | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Database
 |  |
@@ -190,4 +193,12 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
+## Sliding Window
+|  |
+| ------- |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+## Prefix Sum
+|  |
+| ------- |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 <!---LeetCode Topics End-->
