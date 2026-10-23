@@ -55,6 +55,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0215-kth-largest-element-in-an-array) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0496-next-greater-element-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0739-daily-temperatures) |
@@ -178,6 +179,7 @@
 ## Math
 |  |
 | ------- |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0973-k-closest-points-to-origin) |
 ## Geometry
 |  |
