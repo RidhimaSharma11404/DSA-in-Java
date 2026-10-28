@@ -84,6 +84,7 @@
 | [2558-take-gifts-from-the-richest-pile](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3142-check-if-grid-satisfies-conditions) |
 ## Simulation
 |  |
 | ------- |
@@ -216,6 +217,7 @@
 |  |
 | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3142-check-if-grid-satisfies-conditions) |
 ## Bucket Sort
 |  |
 | ------- |
