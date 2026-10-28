@@ -5,9 +5,12 @@ class Solution {
         int count=0;
         Arrays.sort(cost);
         for(int i=n-1;i>=0;i--){
-            if((n-i-1)%3!=2){
-                cost1+=cost[i];
+            count++;
+            if(count==3){
+                count=0;
+                continue;
             }
+            cost1+=cost[i];
 
             
         }
