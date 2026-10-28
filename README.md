@@ -85,6 +85,7 @@
 | [2558-take-gifts-from-the-richest-pile](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3142-check-if-grid-satisfies-conditions) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Simulation
@@ -131,6 +132,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2491-divide-players-into-teams-of-equal-skill) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Data Stream
 |  |
 | ------- |
@@ -255,4 +257,12 @@
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0561-array-partition) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Segment Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 <!---LeetCode Topics End-->
