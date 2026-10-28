@@ -49,6 +49,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -85,6 +86,7 @@
 | [2563-count-the-number-of-fair-pairs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3142-check-if-grid-satisfies-conditions) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Simulation
 |  |
 | ------- |
@@ -158,6 +160,7 @@
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
