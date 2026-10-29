@@ -5,6 +5,7 @@
 ## String
 |  |
 | ------- |
+| [0171-excel-sheet-column-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0344-reverse-string) |
 | [0402-remove-k-digits](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
@@ -213,6 +214,7 @@
 ## Math
 |  |
 | ------- |
+| [0171-excel-sheet-column-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0171-excel-sheet-column-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0523-continuous-subarray-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0523-continuous-subarray-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0973-k-closest-points-to-origin) |
