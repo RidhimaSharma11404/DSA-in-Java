@@ -79,6 +79,7 @@
 | [1051-height-checker](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1051-height-checker) |
 | [1200-minimum-absolute-difference](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1200-minimum-absolute-difference) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1441-build-an-array-with-stack-operations) |
 | [1598-crawler-log-folder](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1598-crawler-log-folder) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -171,6 +172,7 @@
 | [1051-height-checker](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1051-height-checker) |
 | [1200-minimum-absolute-difference](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1200-minimum-absolute-difference) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
@@ -199,6 +201,7 @@
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0287-find-the-duplicate-number) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2563-count-the-number-of-fair-pairs) |
@@ -269,6 +272,7 @@
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0344-reverse-string) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2105-watering-plants-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2105-watering-plants-ii) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2491-divide-players-into-teams-of-equal-skill) |
