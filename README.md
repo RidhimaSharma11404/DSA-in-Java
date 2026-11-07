@@ -229,6 +229,7 @@
 |  |
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0171-excel-sheet-column-number) |
+| [0371-sum-of-two-integers](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0523-continuous-subarray-sum) |
@@ -302,6 +303,7 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0287-find-the-duplicate-number) |
+| [0371-sum-of-two-integers](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0371-sum-of-two-integers) |
 ## Pigeonhole Principle
 |  |
 | ------- |
