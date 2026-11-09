@@ -80,6 +80,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0523-continuous-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0561-array-partition) |
 | [0682-baseball-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0739-daily-temperatures) |
@@ -159,6 +160,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0523-continuous-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0846-hand-of-straights](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0846-hand-of-straights) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -291,6 +293,7 @@
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0303-range-sum-query-immutable) |
 | [0523-continuous-subarray-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0523-continuous-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0560-subarray-sum-equals-k) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Two Pointers
 |  |
