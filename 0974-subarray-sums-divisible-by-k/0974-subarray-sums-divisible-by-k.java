@@ -1,20 +1,25 @@
 class Solution {
     public int subarraysDivByK(int[] nums, int k) {
-        HashMap<Integer,Integer>map=new HashMap<>();
-        map.put(0,1);
-        int sum=0;
+        int n=nums.length;
+        HashMap<Integer,Integer>hp=new HashMap<>();
+        int prefix=0;
         int count=0;
-        for(int num:nums){
-            sum+=num;
-            int rem=sum%k;
+        hp.put(0, 1);
+        for(int i=0;i<n;i++){
+            prefix+=nums[i];
+            int rem=prefix %k;
             if(rem<0){
                 rem+=k;
             }
-            if(map.containsKey(rem)) {
-                count += map.get(rem);
+            if (rem < 0) {
+                rem += k;
             }
 
-            map.put(rem, map.getOrDefault(rem, 0) + 1);
+            if (hp.containsKey(rem)) {
+                count += hp.get(rem);
+            }
+
+            hp.put(rem, hp.getOrDefault(rem, 0) + 1);
         }
 
         return count;
