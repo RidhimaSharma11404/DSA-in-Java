@@ -97,6 +97,7 @@
 | [0739-daily-temperatures](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0739-daily-temperatures) |
 | [0846-hand-of-straights](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0846-hand-of-straights) |
 | [0881-boats-to-save-people](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0881-boats-to-save-people) |
+| [0904-fruit-into-baskets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0905-sort-array-by-parity) |
 | [0918-maximum-sum-circular-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0918-maximum-sum-circular-subarray) |
 | [0973-k-closest-points-to-origin](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0973-k-closest-points-to-origin) |
@@ -176,6 +177,7 @@
 | [0523-continuous-subarray-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0846-hand-of-straights](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0846-hand-of-straights) |
+| [0904-fruit-into-baskets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -304,6 +306,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0904-fruit-into-baskets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0904-fruit-into-baskets) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Prefix Sum
 |  |
