@@ -92,6 +92,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0977-squares-of-a-sorted-array) |
 | [1046-last-stone-weight](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1046-last-stone-weight) |
 | [1051-height-checker](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1051-height-checker) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1200-minimum-absolute-difference](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1200-minimum-absolute-difference) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -357,6 +358,7 @@
 | [0053-maximum-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0152-maximum-product-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0918-maximum-sum-circular-subarray) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Timsort
 |  |
