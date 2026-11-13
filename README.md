@@ -76,6 +76,7 @@
 | [0016-3sum-closest](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0088-merge-sorted-array) |
@@ -286,6 +287,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0048-rotate-image) |
 | [0171-excel-sheet-column-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0171-excel-sheet-column-number) |
 | [0371-sum-of-two-integers](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -305,6 +307,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0054-spiral-matrix) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3142-check-if-grid-satisfies-conditions) |
