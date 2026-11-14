@@ -12,6 +12,7 @@
 | [0171-excel-sheet-column-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0171-excel-sheet-column-number) |
 | [0299-bulls-and-cows](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0299-bulls-and-cows) |
 | [0344-reverse-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0402-remove-k-digits](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
@@ -161,6 +162,7 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0232-implement-queue-using-stacks) |
+| [0387-first-unique-character-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0918-maximum-sum-circular-subarray) |
 | [0933-number-of-recent-calls](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -190,6 +192,7 @@
 | [0169-majority-element](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0219-contains-duplicate-ii) |
 | [0299-bulls-and-cows](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0299-bulls-and-cows) |
+| [0387-first-unique-character-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0496-next-greater-element-i) |
@@ -328,6 +331,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0169-majority-element) |
 | [0299-bulls-and-cows](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0299-bulls-and-cows) |
+| [0387-first-unique-character-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
 ## Sliding Window
 |  |
