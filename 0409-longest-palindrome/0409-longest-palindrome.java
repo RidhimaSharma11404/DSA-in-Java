@@ -5,7 +5,6 @@ class Solution {
         int []freq=new int[128];
         for(int i=0;i<n;i++){
             freq[s.charAt(i)]++;
-
         }
         boolean odd=false;
         for(int i=0;i<128;i++){
@@ -15,13 +14,12 @@ class Solution {
                 longest+=freq[i]-1;
                 odd=true;
             }
+
         }
         if(odd){
             longest++;
         }
         return longest;
-
-        
         
     }
 }
