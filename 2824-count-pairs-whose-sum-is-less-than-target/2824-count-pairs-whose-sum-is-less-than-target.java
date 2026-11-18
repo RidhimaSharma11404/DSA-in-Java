@@ -8,7 +8,7 @@ class Solution {
             if(nums.get(left)+nums.get(right)<target){
                 count+=right-left;
                 left++;
-                
+
             }else{
                 right--;
             }
