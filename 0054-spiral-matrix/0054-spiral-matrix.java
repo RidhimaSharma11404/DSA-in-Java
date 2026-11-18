@@ -2,7 +2,7 @@ class Solution {
     public List<Integer> spiralOrder(int[][] matrix) {
         int n=matrix.length;
         int top=0;
-        int bottom=matrix.length-1;
+        int bottom=n-1;
         int left=0;
         int right=matrix[0].length-1;
         ArrayList<Integer>arr=new ArrayList<>();
@@ -29,6 +29,7 @@ class Solution {
             }
         }
         return arr;
+
         
     }
 }
