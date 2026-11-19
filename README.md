@@ -97,6 +97,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0303-range-sum-query-immutable) |
@@ -197,6 +198,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
 | [0299-bulls-and-cows](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0299-bulls-and-cows) |
 | [0387-first-unique-character-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0409-longest-palindrome) |
@@ -234,6 +236,7 @@
 | [0088-merge-sorted-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0215-kth-largest-element-in-an-array) |
+| [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0561-array-partition](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0561-array-partition) |
@@ -276,6 +279,7 @@
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0287-find-the-duplicate-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1004-max-consecutive-ones-iii) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -308,6 +312,7 @@
 | [0048-rotate-image](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0048-rotate-image) |
 | [0171-excel-sheet-column-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -414,6 +419,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0287-find-the-duplicate-number) |
 | [0371-sum-of-two-integers](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0371-sum-of-two-integers) |
 ## Pigeonhole Principle
