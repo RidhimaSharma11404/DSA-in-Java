@@ -1,6 +1,6 @@
 class Solution {
     public List<List<Integer>> generate(int numRows) {
-        List<List<Integer>>ans=new  ArrayList<>();
+        List<List<Integer>>arr=new ArrayList<>();
         for(int n=0;n<numRows;n++){
             ArrayList<Integer>row=new ArrayList<>();
             long val=1;
@@ -8,9 +8,10 @@ class Solution {
                 row.add((int)val);
                 val=val*(n-k)/(k+1);
             }
-            ans.add(row);
-
+            arr.add(row);
         }
-        return ans; 
+        return arr;
+        
+        
     }
 }
