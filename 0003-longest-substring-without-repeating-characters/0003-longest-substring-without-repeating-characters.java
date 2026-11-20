@@ -16,7 +16,6 @@ class Solution {
             max=Math.max(max,length);
             
         }
-        return max;
-        
+        return max;        
     }
 }
