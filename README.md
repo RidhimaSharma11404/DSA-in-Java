@@ -339,6 +339,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0973-k-closest-points-to-origin) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2409-count-days-spent-together](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2409-count-days-spent-together) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Geometry
 |  |
