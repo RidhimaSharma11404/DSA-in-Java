@@ -11,8 +11,11 @@ class Solution {
                 sum-=nums[left];
                 left++;
             }
+
+
+
         }
-        return min==Integer.MAX_VALUE ? 0:min;
+        return min == Integer.MAX_VALUE ? 0 : min;
         
     }
 }
