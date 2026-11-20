@@ -327,6 +327,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0048-rotate-image) |
 | [0171-excel-sheet-column-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0189-rotate-array) |
