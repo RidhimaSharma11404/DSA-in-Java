@@ -12,6 +12,8 @@ class Solution {
                     streak++;
                 }
                 longest=Math.max(longest,streak);
+
+                
             }
         }
         return longest;
