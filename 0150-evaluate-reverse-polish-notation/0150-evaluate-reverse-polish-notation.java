@@ -2,30 +2,29 @@ class Solution {
     public int evalRPN(String[] tokens) {
         Stack<Integer> st = new Stack<>();
 
-        for(String s : tokens) {
-
-            if(s.equals("+")) {
+        for(String ch : tokens) {
+            if(ch.equals("+")) {
                 int a = st.pop();
                 int b = st.pop();
-                st.push(b + a);
+                st.push(a + b);
 
-            } else if(s.equals("-")) {
+            } else if(ch.equals("-")) {
                 int a = st.pop();
                 int b = st.pop();
                 st.push(b - a);
 
-            } else if(s.equals("*")) {
+            } else if(ch.equals("*")) {
                 int a = st.pop();
                 int b = st.pop();
-                st.push(b * a);
+                st.push(a * b);
 
-            } else if(s.equals("/")) {
+            } else if(ch.equals("/")) {
                 int a = st.pop();
                 int b = st.pop();
                 st.push(b / a);
 
             } else {
-                st.push(Integer.parseInt(s));
+                st.push(Integer.parseInt(ch));
             }
         }
 
