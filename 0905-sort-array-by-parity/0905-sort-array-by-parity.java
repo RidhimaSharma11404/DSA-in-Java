@@ -1,23 +1,35 @@
 class Solution {
     public int[] sortArrayByParity(int[] nums) {
         int n = nums.length;
-        int[] ans = new int[n];
-        int k = 0;
+
+        int[] even = new int[n];
+        int[] odd = new int[n];
+        int[] res = new int[n];
+
+        int e = 0, o = 0;
 
         for (int i = 0; i < n; i++) {
             if (nums[i] % 2 == 0) {
-                ans[k] = nums[i];
-                k++;
+                even[e] = nums[i];
+                e++;
+            } else {
+                odd[o] = nums[i];
+                o++;
             }
         }
 
-        for (int i = 0; i < n; i++) {
-            if (nums[i] % 2 != 0) {
-                ans[k] = nums[i];
-                k++;
-            }
+        int k = 0;
+
+        for (int i = 0; i < e; i++) {
+            res[k] = even[i];
+            k++;
         }
 
-        return ans;
+        for (int i = 0; i < o; i++) {
+            res[k] = odd[i];
+            k++;
+        }
+
+        return res;
     }
 }
