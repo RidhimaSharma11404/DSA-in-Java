@@ -13,6 +13,5 @@ class Solution {
             ans.append(ch);
         }
         return ans.toString();
-        
     }
 }
