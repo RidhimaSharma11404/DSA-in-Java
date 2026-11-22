@@ -39,6 +39,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2409-count-days-spent-together) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2710-remove-trailing-zeros-from-a-string) |
+| [2716-minimize-string-length](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2716-minimize-string-length) |
 ## Stack
 |  |
 | ------- |
@@ -250,6 +251,7 @@
 | [1679-max-number-of-k-sum-pairs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2491-divide-players-into-teams-of-equal-skill) |
+| [2716-minimize-string-length](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2716-minimize-string-length) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Data Stream
 |  |
