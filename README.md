@@ -8,6 +8,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0151-reverse-words-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0171-excel-sheet-column-number) |
@@ -41,6 +42,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0225-implement-stack-using-queues) |
@@ -81,6 +83,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0020-valid-parentheses) |
 | [0856-score-of-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1021-remove-outermost-parentheses) |
