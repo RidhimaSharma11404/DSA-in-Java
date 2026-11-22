@@ -32,6 +32,7 @@
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2390-removing-stars-from-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2409-count-days-spent-together) |
+| [2710-remove-trailing-zeros-from-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2710-remove-trailing-zeros-from-a-string) |
 ## Stack
 |  |
 | ------- |
