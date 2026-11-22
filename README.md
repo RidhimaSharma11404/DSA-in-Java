@@ -33,6 +33,7 @@
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2390-removing-stars-from-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2409-count-days-spent-together) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2710-remove-trailing-zeros-from-a-string) |
