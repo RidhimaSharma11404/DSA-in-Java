@@ -42,6 +42,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0042-trapping-rain-water) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0232-implement-queue-using-stacks) |
 | [0402-remove-k-digits](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0402-remove-k-digits) |
@@ -107,6 +108,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0152-maximum-product-subarray) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -347,6 +349,7 @@
 | [0007-reverse-integer](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0048-rotate-image) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0171-excel-sheet-column-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
