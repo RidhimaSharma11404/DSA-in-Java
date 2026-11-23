@@ -1,41 +1,35 @@
 class MyQueue {
-    Stack<Integer>stack1=new Stack<>();
-    Stack<Integer>stack2=new Stack<>();
+    Stack<Integer> st1 = new Stack<>();
+    Stack<Integer> st2 = new Stack<>();
 
     public MyQueue() {
-        
 
-        
-        
     }
-    
+
     public void push(int x) {
-        stack1.push(x);
-        
+        st1.push(x);
     }
-    
+
     public int pop() {
-        move();
-        return stack2.pop();
-        
-    }
-    
-    public int peek() {
-        move();
-        return stack2.peek();
-        
-    }
-    
-    public boolean empty() {
-        return stack1.isEmpty() && stack2.isEmpty();
-        
-    }
-    public void move() {
-        if (stack2.isEmpty()) {
-            while (!stack1.isEmpty()) {
-                stack2.push(stack1.pop());
+        if (st2.isEmpty()) {
+            while (!st1.isEmpty()) {
+                st2.push(st1.pop());
             }
         }
+        return st2.pop();
+    }
+
+    public int peek() {
+        if (st2.isEmpty()) {
+            while (!st1.isEmpty()) {
+                st2.push(st1.pop());
+            }
+        }
+        return st2.peek();
+    }
+
+    public boolean empty() {
+        return st1.isEmpty() && st2.isEmpty();
     }
 }
 
