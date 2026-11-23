@@ -3,7 +3,7 @@ class Solution {
         PriorityQueue<Integer>pq=new PriorityQueue<>();
         for(int num:nums){
             pq.add(num);
-            if(pq.size()>k){
+            while(pq.size()>k){
                 pq.poll();
             }
         }
