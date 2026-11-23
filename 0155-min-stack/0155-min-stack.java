@@ -1,36 +1,35 @@
 class MinStack {
-
-    Stack<Integer> stack = new Stack<>();
-    Stack<Integer> minStack = new Stack<>();
+    Stack<Integer> st = new Stack<>();
+    Stack<Integer> minstack = new Stack<>();
 
     public MinStack() {
-        
+
     }
 
-    public void push(int value) {
-        stack.push(value);
+    public void push(int val) {
+        st.push(val);
 
-        if (minStack.isEmpty()) {
-            minStack.push(value);
-        } else {
-            minStack.push(Math.min(value, minStack.peek()));
+        if (minstack.isEmpty() || val <= minstack.peek()) {
+            minstack.push(val);
         }
     }
 
     public void pop() {
-        stack.pop();
-        minStack.pop();
+        int removed = st.pop();
+
+        if (removed == minstack.peek()) {
+            minstack.pop();
+        }
     }
 
     public int top() {
-        return stack.peek();
+        return st.peek();
     }
 
     public int getMin() {
-        return minStack.peek();
+        return minstack.peek();
     }
 }
-
 /**
  * Your MinStack object will be instantiated and called as such:
  * MinStack obj = new MinStack();
