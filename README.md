@@ -167,6 +167,7 @@
 | [1732-find-the-highest-altitude](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1732-find-the-highest-altitude) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2073-time-needed-to-buy-tickets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2073-time-needed-to-buy-tickets) |
@@ -193,6 +194,7 @@
 | [0844-backspace-string-compare](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0844-backspace-string-compare) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1441-build-an-array-with-stack-operations) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2073-time-needed-to-buy-tickets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2073-time-needed-to-buy-tickets) |
 | [2105-watering-plants-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2105-watering-plants-ii) |
@@ -210,6 +212,7 @@
 | [0918-maximum-sum-circular-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0918-maximum-sum-circular-subarray) |
 | [0933-number-of-recent-calls](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2073-time-needed-to-buy-tickets) |
 ## Design
 |  |
@@ -366,6 +369,7 @@
 | [0523-continuous-subarray-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0523-continuous-subarray-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0973-k-closest-points-to-origin) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2409-count-days-spent-together](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2409-count-days-spent-together) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3726-remove-zeros-in-decimal-representation) |
@@ -541,4 +545,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0128-longest-consecutive-sequence) |
+## Recursion
+|  |
+| ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
