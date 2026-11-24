@@ -17,7 +17,6 @@ class Solution {
         }else{
             return pq.poll();
         }
-
-        
+       
     }
 }
