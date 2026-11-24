@@ -6,18 +6,17 @@ class Solution {
                     int db=b[0]*b[0]+b[1]*b[1];
                     return db-da;
                 }
-        );
+        ); 
         for(int []point:points){
             pq.add(point);
-            if(pq.size()>k){
+            while(pq.size()>k){
                 pq.poll();
             }
         }
         int [][]ans=new int[k][2];
-        for(int i=0;i<k;i++){
+        for(int i=0;i<k;i++ ){
             ans[i]=pq.poll();
         }
         return ans;
-
     }
 }
