@@ -190,6 +190,7 @@
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3142-check-if-grid-satisfies-conditions) |
+| [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3195-find-the-minimum-area-to-cover-all-ones-i) |
 | [3477-fruits-into-baskets-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3477-fruits-into-baskets-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -403,6 +404,7 @@
 | [0054-spiral-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0054-spiral-matrix) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3142-check-if-grid-satisfies-conditions) |
+| [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3195-find-the-minimum-area-to-cover-all-ones-i) |
 ## Bucket Sort
 |  |
 | ------- |
