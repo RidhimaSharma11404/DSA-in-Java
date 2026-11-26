@@ -250,6 +250,7 @@
 | [0001-two-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0128-longest-consecutive-sequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0128-longest-consecutive-sequence) |
+| [0142-linked-list-cycle-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
@@ -469,6 +470,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0125-valid-palindrome) |
+| [0142-linked-list-cycle-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0189-rotate-array) |
@@ -523,6 +525,7 @@
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0142-linked-list-cycle-ii) |
 | [0287-find-the-duplicate-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0287-find-the-duplicate-number) |
 ## Bubble Sort
 |  |
@@ -578,6 +581,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0142-linked-list-cycle-ii) |
 | [0707-design-linked-list](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
