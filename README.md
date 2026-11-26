@@ -211,6 +211,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2390-removing-stars-from-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2390-removing-stars-from-a-string) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [3360-stone-removal-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3360-stone-removal-game) |
 | [3477-fruits-into-baskets-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3477-fruits-into-baskets-ii) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3726-remove-zeros-in-decimal-representation) |
 ## Queue
@@ -389,6 +390,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2409-count-days-spent-together](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2409-count-days-spent-together) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [3360-stone-removal-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3360-stone-removal-game) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Geometry
