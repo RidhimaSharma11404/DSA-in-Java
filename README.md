@@ -477,6 +477,7 @@
 | [0344-reverse-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0844-backspace-string-compare](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0844-backspace-string-compare) |
+| [0876-middle-of-the-linked-list](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0922-sort-array-by-parity-ii) |
@@ -578,4 +579,5 @@
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0707-design-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
