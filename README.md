@@ -577,11 +577,13 @@
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0206-reverse-linked-list) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0021-merge-two-sorted-lists) |
 | [0142-linked-list-cycle-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0206-reverse-linked-list) |
 | [0707-design-linked-list](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0707-design-linked-list) |
