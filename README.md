@@ -17,6 +17,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0402-remove-k-digits](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0409-longest-palindrome) |
+| [0412-fizz-buzz](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0692-top-k-frequent-words](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0692-top-k-frequent-words) |
@@ -205,6 +206,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0054-spiral-matrix) |
+| [0412-fizz-buzz](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0844-backspace-string-compare) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1441-build-an-array-with-stack-operations) |
@@ -391,6 +393,7 @@
 | [0189-rotate-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0371-sum-of-two-integers) |
+| [0412-fizz-buzz](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0523-continuous-subarray-sum) |
