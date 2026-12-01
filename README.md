@@ -138,6 +138,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0303-range-sum-query-immutable) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0373-find-k-pairs-with-smallest-sums) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0485-max-consecutive-ones) |
@@ -264,6 +265,7 @@
 | [0299-bulls-and-cows](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0299-bulls-and-cows) |
 | [0387-first-unique-character-in-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0409-longest-palindrome) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/0523-continuous-subarray-sum) |
