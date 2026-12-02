@@ -25,6 +25,7 @@ class Solution {
         int up = func(i-1,j,dp);
         int down = func(i,j-1,dp);
 
-        return dp[i][j] = up+down;
+        dp[i][j] = up+down;
+        return dp[i][j];
     }
 }
