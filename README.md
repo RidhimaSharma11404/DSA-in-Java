@@ -43,6 +43,7 @@
 | [2409-count-days-spent-together](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2409-count-days-spent-together) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [2716-minimize-string-length](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2716-minimize-string-length) |
+| [3884-first-matching-character-from-both-ends](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -517,6 +518,7 @@
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3884-first-matching-character-from-both-ends](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/3884-first-matching-character-from-both-ends) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
