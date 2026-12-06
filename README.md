@@ -38,6 +38,7 @@
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
+| [2103-rings-and-rods](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2103-rings-and-rods) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2390-removing-stars-from-a-string](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2390-removing-stars-from-a-string) |
@@ -289,6 +290,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2103-rings-and-rods](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2103-rings-and-rods) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2716-minimize-string-length](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2716-minimize-string-length) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RidhimaSharma11404/DSA-in-Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
