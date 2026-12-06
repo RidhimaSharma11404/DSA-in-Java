@@ -7,14 +7,12 @@ class Solution {
             }else{
                 st.push(ch);
             }
-
         }
         StringBuilder ans=new StringBuilder();
-        for(char c:st){
-            ans.append(c);
+        while(!st.isEmpty()){
+            ans.append(st.pop());
         }
-        return ans.toString();
-
+        return ans.reverse().toString();
         
     }
 }
